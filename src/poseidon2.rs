@@ -302,7 +302,7 @@ mod tests {
                 inputs,
                 outputs,
                 1,
-                parse("0x1ce9cd7e81d1ebe39d506dbb3ce74f93c00ef134ed4ea8b64bee95801168ba81")
+                parse("0x05910e52a30722c4446204ca4afaa1ce2c072f6b07c8d216c83b133efb98857b")
             )
             .is_ok()
         );
@@ -311,7 +311,7 @@ mod tests {
                 inputs,
                 outputs,
                 2,
-                parse("0xe8906483f0a4b55088884fb7d219ca01a781a62c2653a133bbfc141bcf59772b")
+                parse("0xd1f4d6b49418d728fd38c88934bb8e7b29ee4ad8b5e32adb582acb719dfe99d9")
             )
             .is_ok()
         );
@@ -320,7 +320,7 @@ mod tests {
                 inputs,
                 outputs,
                 3,
-                parse("0x3c5bcdc92f2f42612b7e069e11bf33957629feafaef46e3b5d4fae5f237fe099")
+                parse("0xff4d2d3e1ced7e794633b281190ef75c9514df596f89bc651e69e0f4d10eb915")
             )
             .is_ok()
         );
@@ -341,7 +341,7 @@ mod tests {
                 inputs,
                 outputs,
                 1,
-                parse("0x75a7539c42fda544ea2302677627fc6b2f5b51feb778035409b248da57dd4640")
+                parse("0x05910e52a30722c4446204ca4afaa1ce2c072f6b07c8d216c83b133efb98857b")
             )
             .is_ok()
         );
@@ -350,7 +350,7 @@ mod tests {
                 inputs,
                 outputs,
                 2,
-                parse("0x9d8bee4dab499b1e3abffa2ee765eef3662295c32e0c40a6ace0ab63bc6e5a64")
+                parse("0xd1f4d6b49418d728fd38c88934bb8e7b29ee4ad8b5e32adb582acb719dfe99d9")
             )
             .is_ok()
         );
@@ -359,7 +359,7 @@ mod tests {
                 inputs,
                 outputs,
                 3,
-                parse("0xb8335edba106318875c1ceda0f6653f822c81ee3811ae75268caacdc9c0a1221")
+                parse("0xff4d2d3e1ced7e794633b281190ef75c9514df596f89bc651e69e0f4d10eb915")
             )
             .is_ok()
         );
@@ -379,7 +379,7 @@ mod tests {
                 inputs,
                 outputs,
                 1,
-                parse("0xf0092b7e94468f8c4a550a2f832519c344ca246b29b7c28d8bbc56a5d757a1dc")
+                parse("0x6e2a92c074cc7a5db647043a2bcfc4a844e5cc6e332990b3e5e25850b412cc06")
             )
             .is_ok()
         );
@@ -388,7 +388,7 @@ mod tests {
                 inputs,
                 outputs,
                 2,
-                parse("0x93d8acdc272d92cccd79e9da307a15c271cb952686948ac3d318d38afdafb0f6")
+                parse("0x03e8ab29a909191c71f327ef370bdafc1ae454a181fa366d645494f92401d508")
             )
             .is_ok()
         );
@@ -397,7 +397,7 @@ mod tests {
                 inputs,
                 outputs,
                 3,
-                parse("0xa5bfe82585cd679270098804dd6760b4745a1fc4609181a766f6bb97d42bf728")
+                parse("0xc22227c0963e16e0ddf354029a938854680f154e6a83d41cde2c31471633ce7a")
             )
             .is_ok()
         );
@@ -418,7 +418,7 @@ mod tests {
                 inputs,
                 outputs,
                 1,
-                parse("0xd994e4f0e0dd0a0017760fa160dd2d22beded9727443810db12cb3721cb5c620")
+                parse("0x6e2a92c074cc7a5db647043a2bcfc4a844e5cc6e332990b3e5e25850b412cc06")
             )
             .is_ok()
         );
@@ -427,7 +427,7 @@ mod tests {
                 inputs,
                 outputs,
                 2,
-                parse("0xef8608aa72dff40745fa5a5f38ba7b4ac7632a7dc0b1542ea089b5cc5ae73ed3")
+                parse("0x03e8ab29a909191c71f327ef370bdafc1ae454a181fa366d645494f92401d508")
             )
             .is_ok()
         );
@@ -436,7 +436,7 @@ mod tests {
                 inputs,
                 outputs,
                 3,
-                parse("0x58840a1be23fcfbcbdd88fd9ace76c041d58aabf73f64bc99f58f87df0a814df")
+                parse("0xc22227c0963e16e0ddf354029a938854680f154e6a83d41cde2c31471633ce7a")
             )
             .is_ok()
         );
@@ -520,7 +520,7 @@ mod tests {
                 inputs,
                 outputs,
                 1,
-                parse("0x5ee8dab7b3ea5466a20dc2655de4e732775564956dca02b73fcd0d1000ad8d29")
+                parse("0xa1f54927b7d0da47b6a912e93a6c6a2fc853ecf3d2bb3620c32005f4957c24c7")
             )
             .is_ok()
         );
@@ -529,7 +529,7 @@ mod tests {
                 inputs,
                 outputs,
                 2,
-                parse("0x3a7423f485cc74ec20606e59ed49f4c84413fe74f64c95a358d13052e60933e9")
+                parse("0x3dc5834b315b10e00458e9388da397f07657e6c4e880be2acd07c8f1333a7c10")
             )
             .is_ok()
         );
@@ -538,7 +538,7 @@ mod tests {
                 inputs,
                 outputs,
                 3,
-                parse("0xd68330f9ae77d844bec97aa3ef099a88e8b424cb015ce1d2fdd7f16c24954071")
+                parse("0x26cdf5c309751d6b38aadd44394f2eeecd8a421d43b96b325eaf14aceab3808b")
             )
             .is_ok()
         );
@@ -571,7 +571,7 @@ mod tests {
                 inputs,
                 outputs,
                 1,
-                parse("0x6e301c0fe83b16b9235d34542060c9f536816cea1ff578061a0cdcea39a2912c")
+                parse("0xa1f54927b7d0da47b6a912e93a6c6a2fc853ecf3d2bb3620c32005f4957c24c7")
             )
             .is_ok()
         );
@@ -580,7 +580,7 @@ mod tests {
                 inputs,
                 outputs,
                 2,
-                parse("0xa0a749eef26755980bd249d46d8c79e23600a54bff93f4d6362ddea1cee4711b")
+                parse("0x3dc5834b315b10e00458e9388da397f07657e6c4e880be2acd07c8f1333a7c10")
             )
             .is_ok()
         );
@@ -589,7 +589,7 @@ mod tests {
                 inputs,
                 outputs,
                 3,
-                parse("0xe087520a3f11500eee7320e395063f3a7ed48ae84f72edae096c9420d16adb4d")
+                parse("0x26cdf5c309751d6b38aadd44394f2eeecd8a421d43b96b325eaf14aceab3808b")
             )
             .is_ok()
         );
