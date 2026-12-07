@@ -1067,21 +1067,21 @@ mod tests {
 
     #[test]
     fn test_bit_decomposer_chip_bluesky_1() {
-        let c = parse_hash("0xf6b65ce6b4d4f15a1069bf9aac7716fbe325d28daf316f2a47c4c9ad58fd1b7a");
+        let c = parse_hash("0x05910e52a30722c4446204ca4afaa1ce2c072f6b07c8d216c83b133efb98857b");
         test_bit_decomposer_chip::<BS, BS, 1>(0, 2, c);
         test_bit_decomposer_chip::<BS, BS, 1>(1, 2, c);
     }
 
     #[test]
     fn test_bit_decomposer_chip_goldilocks_1() {
-        let c = parse_hash("0xdaf473c36f3d7c29664635b4895632b78eb9fb497a94fd6200ebacf3f678bfcf");
+        let c = parse_hash("0xa1f54927b7d0da47b6a912e93a6c6a2fc853ecf3d2bb3620c32005f4957c24c7");
         test_bit_decomposer_chip::<GL, GL4, 1>(0, 2, c);
         test_bit_decomposer_chip::<GL, GL4, 1>(1, 2, c);
     }
 
     #[test]
     fn test_bit_decomposer_chip_bluesky_2() {
-        let c = parse_hash("0x7625329190aebd0e5d7f9083720c56387627f51ec12e5b3bf4feabe0035751d5");
+        let c = parse_hash("0x05910e52a30722c4446204ca4afaa1ce2c072f6b07c8d216c83b133efb98857b");
         test_bit_decomposer_chip::<BS, BS, 2>(0, 2, c);
         test_bit_decomposer_chip::<BS, BS, 2>(1, 2, c);
         test_bit_decomposer_chip::<BS, BS, 2>(2, 2, c);
@@ -1090,7 +1090,7 @@ mod tests {
 
     #[test]
     fn test_bit_decomposer_chip_goldilocks_2() {
-        let c = parse_hash("0xe2f6c2bbd23faf4b10b9c059dbe649578e07a19081534cdc065de586c3e16b75");
+        let c = parse_hash("0xa1f54927b7d0da47b6a912e93a6c6a2fc853ecf3d2bb3620c32005f4957c24c7");
         test_bit_decomposer_chip::<GL, GL4, 2>(0, 2, c);
         test_bit_decomposer_chip::<GL, GL4, 2>(1, 2, c);
         test_bit_decomposer_chip::<GL, GL4, 2>(2, 2, c);
@@ -1099,7 +1099,7 @@ mod tests {
 
     #[test]
     fn test_bit_decomposer_chip_bluesky_3() {
-        let c = parse_hash("0xb1930173d71692072901628221861cb00455959198e2ce76869231982a511d05");
+        let c = parse_hash("0x05910e52a30722c4446204ca4afaa1ce2c072f6b07c8d216c83b133efb98857b");
         test_bit_decomposer_chip::<BS, BS, 3>(0, 2, c);
         test_bit_decomposer_chip::<BS, BS, 3>(1, 2, c);
         test_bit_decomposer_chip::<BS, BS, 3>(2, 2, c);
@@ -1112,7 +1112,7 @@ mod tests {
 
     #[test]
     fn test_bit_decomposer_chip_goldilocks_3() {
-        let c = parse_hash("0x8cfbdf66a2ce5a52b0f0ffd67ef9942afdf9ec144062c921577787b0afd3fa4c");
+        let c = parse_hash("0xa1f54927b7d0da47b6a912e93a6c6a2fc853ecf3d2bb3620c32005f4957c24c7");
         test_bit_decomposer_chip::<GL, GL4, 3>(0, 2, c);
         test_bit_decomposer_chip::<GL, GL4, 3>(1, 2, c);
         test_bit_decomposer_chip::<GL, GL4, 3>(2, 2, c);
@@ -1182,7 +1182,7 @@ mod tests {
 
     #[test]
     fn test_const_bit_comparator_chip_bluesky_1() {
-        let c = parse_hash("0x177380e1a13ba90af7c8ac8bb2574ed46d4d7a8b3f48b97722855213b89c1f80");
+        let c = parse_hash("0x57f746403a24acaeaea527f90120ac3769d1db4ed65f13a28e91111170276227");
         test_const_bit_comparator_chip::<BS, BS, 1>(0, 0, 4, c);
         test_const_bit_comparator_chip::<BS, BS, 1>(1, 0, 4, c);
         test_const_bit_comparator_chip::<BS, BS, 1>(0, 1, 4, c);
@@ -1191,7 +1191,7 @@ mod tests {
 
     #[test]
     fn test_const_bit_comparator_chip_goldilocks_1() {
-        let c = parse_hash("0xdd847268e2b1e1ce8dbbc4bc8b86ff394cb1f2d91ff8b18d7d8ce4bf0062f629");
+        let c = parse_hash("0x1c12542a733480c6b7689b7198a38a27b537a99e4d61a85ef9741704c785433b");
         test_const_bit_comparator_chip::<GL, GL4, 1>(0, 0, 4, c);
         test_const_bit_comparator_chip::<GL, GL4, 1>(1, 0, 4, c);
         test_const_bit_comparator_chip::<GL, GL4, 1>(0, 1, 4, c);
@@ -1200,7 +1200,7 @@ mod tests {
 
     #[test]
     fn test_const_bit_comparator_chip_bluesky_2() {
-        let c = parse_hash("0xaa0545c74dc59bc8791d6fa3d028490b014bcffb33e53a58675fda610f57d22a");
+        let c = parse_hash("0x4a3ce9658b8312518b65e4576e6afac8eeacd7a0f0f96eaede51d36c30885274");
         test_const_bit_comparator_chip::<BS, BS, 2>(0, 0, 4, c);
         test_const_bit_comparator_chip::<BS, BS, 2>(1, 0, 4, c);
         test_const_bit_comparator_chip::<BS, BS, 2>(2, 0, 4, c);
@@ -1221,7 +1221,7 @@ mod tests {
 
     #[test]
     fn test_const_bit_comparator_chip_goldilocks_2() {
-        let c = parse_hash("0x1c2780acbd26fbc20bcff1744471320ff5a2c61f1f614ed3379dd04cdb66ae60");
+        let c = parse_hash("0xbbef95d6d132f985136eab25fc702742ba02585bd9f44ba77aed77c974a75fce");
         test_const_bit_comparator_chip::<GL, GL4, 2>(0, 0, 4, c);
         test_const_bit_comparator_chip::<GL, GL4, 2>(1, 0, 4, c);
         test_const_bit_comparator_chip::<GL, GL4, 2>(2, 0, 4, c);
@@ -1290,7 +1290,7 @@ mod tests {
     #[test]
     fn test_full_bit_decomposer_chip_bluesky() {
         type Chip = FullBitDecomposerChip256<BS>;
-        let c = parse_hash("0xa4ce5c52deb7593d92be1182faee88f9d247b3b1ce7cd7309c4255a235bb28f9");
+        let c = parse_hash("0x9f31e1fb57e3036f1656ea947c1b5dbb6b7ddebdd7ad747c37abda4803417330");
         test_full_bit_decomposer_chip_impl::<BS, BS, Chip, 256>(0, 4, c);
         test_full_bit_decomposer_chip_impl::<BS, BS, Chip, 256>(1, 4, c);
         test_full_bit_decomposer_chip_impl::<BS, BS, Chip, 256>(2, 4, c);
@@ -1304,7 +1304,7 @@ mod tests {
     #[test]
     fn test_full_bit_decomposer_chip_goldilocks() {
         type Chip = FullBitDecomposerChip64<GL>;
-        let c = parse_hash("0x3c60d8f0a9aefad1d8856c04b12ed9e274aa0cc20fbc24f699078ecc9ca85d6e");
+        let c = parse_hash("0xce037752c95feafd09a8a632eaf506cb7abe05a9785f69bfc8a37a1fdda2c227");
         test_full_bit_decomposer_chip_impl::<GL, GL4, Chip, 64>(0, 4, c);
         test_full_bit_decomposer_chip_impl::<GL, GL4, Chip, 64>(1, 4, c);
         test_full_bit_decomposer_chip_impl::<GL, GL4, Chip, 64>(2, 4, c);
@@ -1318,7 +1318,7 @@ mod tests {
     #[test]
     fn test_full_bit_decomposer_chip_koalabear() {
         type Chip = FullBitDecomposerChip32<KB>;
-        let c = parse_hash("0x088509e6bc8724feb5d6c210d10f39baeec09e798a50d3bc518bfb076fe2becf");
+        let c = parse_hash("0x7aac6ee69490017f7c03b7c7e6550dbfb617a592fa97dd8f447405e7315cbb9b");
         test_full_bit_decomposer_chip_impl::<KB, KB8, Chip, 32>(0, 4, c);
         test_full_bit_decomposer_chip_impl::<KB, KB8, Chip, 32>(1, 4, c);
         test_full_bit_decomposer_chip_impl::<KB, KB8, Chip, 32>(2, 4, c);
@@ -1550,7 +1550,7 @@ mod tests {
 
     #[test]
     fn test_trit_decomposer_chip_bluesky_1() {
-        let c = parse_hash("0xf6b65ce6b4d4f15a1069bf9aac7716fbe325d28daf316f2a47c4c9ad58fd1b7a");
+        let c = parse_hash("0x05910e52a30722c4446204ca4afaa1ce2c072f6b07c8d216c83b133efb98857b");
         test_trit_decomposer_chip::<BS, BS, 1>(0, 2, c);
         test_trit_decomposer_chip::<BS, BS, 1>(1, 2, c);
         test_trit_decomposer_chip::<BS, BS, 1>(2, 2, c);
@@ -1558,7 +1558,7 @@ mod tests {
 
     #[test]
     fn test_trit_decomposer_chip_goldilocks_1() {
-        let c = parse_hash("0xdaf473c36f3d7c29664635b4895632b78eb9fb497a94fd6200ebacf3f678bfcf");
+        let c = parse_hash("0xa1f54927b7d0da47b6a912e93a6c6a2fc853ecf3d2bb3620c32005f4957c24c7");
         test_trit_decomposer_chip::<GL, GL4, 1>(0, 2, c);
         test_trit_decomposer_chip::<GL, GL4, 1>(1, 2, c);
         test_trit_decomposer_chip::<GL, GL4, 1>(2, 2, c);
@@ -1566,7 +1566,7 @@ mod tests {
 
     #[test]
     fn test_trit_decomposer_chip_bluesky_2() {
-        let c = parse_hash("0x7625329190aebd0e5d7f9083720c56387627f51ec12e5b3bf4feabe0035751d5");
+        let c = parse_hash("0x05910e52a30722c4446204ca4afaa1ce2c072f6b07c8d216c83b133efb98857b");
         test_trit_decomposer_chip::<BS, BS, 2>(0, 2, c);
         test_trit_decomposer_chip::<BS, BS, 2>(1, 2, c);
         test_trit_decomposer_chip::<BS, BS, 2>(2, 2, c);
@@ -1580,7 +1580,7 @@ mod tests {
 
     #[test]
     fn test_trit_decomposer_chip_goldilocks_2() {
-        let c = parse_hash("0xe2f6c2bbd23faf4b10b9c059dbe649578e07a19081534cdc065de586c3e16b75");
+        let c = parse_hash("0xa1f54927b7d0da47b6a912e93a6c6a2fc853ecf3d2bb3620c32005f4957c24c7");
         test_trit_decomposer_chip::<GL, GL4, 2>(0, 2, c);
         test_trit_decomposer_chip::<GL, GL4, 2>(1, 2, c);
         test_trit_decomposer_chip::<GL, GL4, 2>(2, 2, c);
@@ -1594,7 +1594,7 @@ mod tests {
 
     #[test]
     fn test_trit_decomposer_chip_bluesky_3() {
-        let c = parse_hash("0xb1930173d71692072901628221861cb00455959198e2ce76869231982a511d05");
+        let c = parse_hash("0x05910e52a30722c4446204ca4afaa1ce2c072f6b07c8d216c83b133efb98857b");
         test_trit_decomposer_chip::<BS, BS, 3>(0, 2, c);
         test_trit_decomposer_chip::<BS, BS, 3>(1, 2, c);
         test_trit_decomposer_chip::<BS, BS, 3>(2, 2, c);
@@ -1626,7 +1626,7 @@ mod tests {
 
     #[test]
     fn test_trit_decomposer_chip_goldilocks_3() {
-        let c = parse_hash("0x8cfbdf66a2ce5a52b0f0ffd67ef9942afdf9ec144062c921577787b0afd3fa4c");
+        let c = parse_hash("0xa1f54927b7d0da47b6a912e93a6c6a2fc853ecf3d2bb3620c32005f4957c24c7");
         test_trit_decomposer_chip::<GL, GL4, 3>(0, 2, c);
         test_trit_decomposer_chip::<GL, GL4, 3>(1, 2, c);
         test_trit_decomposer_chip::<GL, GL4, 3>(2, 2, c);
@@ -1715,7 +1715,7 @@ mod tests {
 
     #[test]
     fn test_const_trit_comparator_chip_bluesky_1() {
-        let c = parse_hash("0xcad64b4dbd6870f34fe061d4e8a1a62fb11b2859d2af6871cacfd800922e0355");
+        let c = parse_hash("0x500b0de17703aa389cfbf2fd5467284b650f0795d02344d3ad11e806d912c741");
         test_const_trit_comparator_chip::<BS, BS, 1>(0, 0, 4, c);
         test_const_trit_comparator_chip::<BS, BS, 1>(1, 0, 4, c);
         test_const_trit_comparator_chip::<BS, BS, 1>(2, 0, 4, c);
@@ -1729,7 +1729,7 @@ mod tests {
 
     #[test]
     fn test_const_trit_comparator_chip_goldilocks_1() {
-        let c = parse_hash("0x66b744d7a46b4e26b5b17ec35b92df84a48147857f97f37c65de37d177944454");
+        let c = parse_hash("0x954f54e0fcb27dd87adb149d6bf899ddd4cade33398057d9f99f762dfe90b865");
         test_const_trit_comparator_chip::<GL, GL4, 1>(0, 0, 4, c);
         test_const_trit_comparator_chip::<GL, GL4, 1>(1, 0, 4, c);
         test_const_trit_comparator_chip::<GL, GL4, 1>(2, 0, 4, c);
@@ -1743,7 +1743,7 @@ mod tests {
 
     #[test]
     fn test_const_trit_comparator_chip_bluesky_2() {
-        let c = parse_hash("0x46c333240b76b277275cec213d8923af46580c19f250ce4280b5cc353b4203d5");
+        let c = parse_hash("0x17cca274650aad3925c4022b751d5355bb1df6016103fd514a21a78a78993321");
         for i in 0..9 {
             for j in 0..9 {
                 test_const_trit_comparator_chip::<BS, BS, 2>(i, j, 4, c);
@@ -1753,7 +1753,7 @@ mod tests {
 
     #[test]
     fn test_const_trit_comparator_chip_goldilocks_2() {
-        let c = parse_hash("0x2898c15d3f423b347de562e4ac541f93573ce5acdbd44ac27a71bd07aa41d714");
+        let c = parse_hash("0x01f80b40dca0143ae6091bd3df23ee55dabb9a9bb5291934a1350ca7e0a4db97");
         for i in 0..9 {
             for j in 0..9 {
                 test_const_trit_comparator_chip::<GL, GL4, 2>(i, j, 4, c);
@@ -1811,7 +1811,7 @@ mod tests {
     #[test]
     fn test_full_trit_decomposer_chip_bluesky() {
         type Chip = FullTritDecomposerChip256<BS>;
-        let c = parse_hash("0x2a92aca3b3d7c4519dc8e3c459c645f2a2ef8ec4e5d451e0e765b890b0057d92");
+        let c = parse_hash("0x500c4bdab36714ea2685152dfecfcd5ba29fffe62fb287856a1faaa5e08a49f1");
         test_full_trit_decomposer_chip_impl::<BS, BS, Chip, 162>(0, 4, c);
         test_full_trit_decomposer_chip_impl::<BS, BS, Chip, 162>(1, 4, c);
         test_full_trit_decomposer_chip_impl::<BS, BS, Chip, 162>(2, 4, c);
@@ -1829,7 +1829,7 @@ mod tests {
     #[test]
     fn test_full_trit_decomposer_chip_goldilocks() {
         type Chip = FullTritDecomposerChip64<GL>;
-        let c = parse_hash("0x8598c10562dd02ecdae9393ecb37e47c26bea2e4836c02437d859b1e05496d70");
+        let c = parse_hash("0x998dddf13029d42a39f8ad84175abf437ea9ef7b64f6d43853cbc4233e648eab");
         test_full_trit_decomposer_chip_impl::<GL, GL4, Chip, 41>(0, 4, c);
         test_full_trit_decomposer_chip_impl::<GL, GL4, Chip, 41>(1, 4, c);
         test_full_trit_decomposer_chip_impl::<GL, GL4, Chip, 41>(2, 4, c);
@@ -1847,7 +1847,7 @@ mod tests {
     #[test]
     fn test_full_trit_decomposer_chip_koalabear() {
         type Chip = FullTritDecomposerChip32<KB>;
-        let c = parse_hash("0xa9ab1326648b05cb7a9847d98c6bfa327771c4c82753cee2588247ad6ad74bd3");
+        let c = parse_hash("0x83a0b5fecb8a74286348b0dc807753d361f0b7ed04778b64451b7ab45336d3a8");
         test_full_trit_decomposer_chip_impl::<KB, KB8, Chip, 21>(0, 4, c);
         test_full_trit_decomposer_chip_impl::<KB, KB8, Chip, 21>(1, 4, c);
         test_full_trit_decomposer_chip_impl::<KB, KB8, Chip, 21>(2, 4, c);

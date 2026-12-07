@@ -1,6 +1,6 @@
 [package]
 name = "starkom-gadgets"
-version = "4.0.1"
+version = "5.0.0"
 description = "Reusable Starkom chips."
 license = "Apache-2.0"
 repository = "https://github.com/libernet-xyz/gadgets.git"
@@ -18,12 +18,13 @@ anyhow = "1.0.104"
 primitive-types = "0.14.0"
 sha3 = "0.12.0"
 starkom-bluesky = { version = "4.0.1", optional = true }
+starkom-bn254 = { version = "1.0.0", optional = true }
 starkom-ff = "5.0.2"
 starkom-goldilocks = { version = "4.0.0", optional = true }
 starkom-koalabear = { version = "2.0.0", optional = true }
-starkom-pcs = "12.0.0"
-starkom-plonk = "12.1.0"
-starkom-poseidon = "5.1.4"
+starkom-pcs = "12.0.1"
+starkom-plonk = "13.1.0"
+starkom-poseidon = "5.2.0"
 starkom-poseidon2 = "7.1.3"
 starkom-schraderbrau = { version = "2.0.0", optional = true }
 
@@ -34,6 +35,7 @@ bluesky = [
   "starkom-poseidon/bluesky",
   "starkom-poseidon2/bluesky",
 ]
+bn254 = ["starkom-bn254", "starkom-poseidon/bn254"]
 goldilocks = [
   "starkom-goldilocks",
   "starkom-poseidon/goldilocks",

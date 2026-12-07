@@ -448,7 +448,7 @@ mod tests {
                 parse("0x4381d1ea2b2e3e264aec0c7a7a6f316f536e8db66b69123a7a7a64884bd636d0"),
                 parse("0x5a58da4b384aa6b74c06a18fe40a837b7b8f756e06064180c3c966859f75d049"),
             ],
-            parse("0xabc0b16022941f200d5f07c247b0f771d0cda528a9be0cea49f679c4bf03ab66"),
+            parse("0xba6965cd71626915e1306906b31868885f9412d0527ce07d2554a001fac5ada0"),
         );
         test_sponge_impl::<BS, BS, Poseidon1BlueSkyT3, 3, 2, 1, 3>(
             91,
@@ -457,7 +457,7 @@ mod tests {
                 parse("0x2211e25575a1c1217c237255c41496f2f879011377d70dd985b51651ff0b0900"),
                 parse("0x3d4bceb13ed19d3399429f5ef3cc255eaffb6b3109837d7df932ddbc9720a227"),
             ],
-            parse("0x49b46c0ab33cd1074e391377683b4920aeacf197c3d213336e78a30c98a7a635"),
+            parse("0xd7c359caca0bc0b8c713fac3d943c682ccf4d9a845aea6110624e7045b992059"),
         );
         test_sponge_impl::<BS, BS, Poseidon1BlueSkyT3, 3, 2, 1, 4>(
             91,
@@ -466,7 +466,7 @@ mod tests {
                 parse("0x02496e885e73e6afdd957d9752873172f59ae0bce4b202f4de13c1caeedf589a"),
                 parse("0x1efb18e5114aeb46d0ee3709e07bbe7f1687a463f3eab9ee83342f828742b3f3"),
             ],
-            parse("0xd22a0c61f1d32c21be57a26136351d8eb49a8c24ed511b79b53d67259c5c4e39"),
+            parse("0xeb5a12dcfb4d21690fe62aa94005963477d1e1a5ee82a9b365ca369a92182a04"),
         );
         test_sponge_impl::<BS, BS, Poseidon1BlueSkyT3, 3, 2, 1, 5>(
             91,
@@ -475,7 +475,7 @@ mod tests {
                 parse("0x00dcb52229b91f80158e426fb94e4462ff0c0e6a06b9ab677e30ccb05502aa42"),
                 parse("0x78a06199c8eb975c59ab0640a1c2905a2d79bb3eae1ceda2c6bda0a6afe03357"),
             ],
-            parse("0x2204c286c58e06c5a931526899c3921bddf02d5393dd436d09e328906054f136"),
+            parse("0x352d82a409d633bff53e2e683cb18569b124259400430cc651c68f2a7b4e0894"),
         );
         test_sponge_impl::<BS, BS, Poseidon1BlueSkyT3, 3, 2, 1, 6>(
             91,
@@ -484,7 +484,7 @@ mod tests {
                 parse("0x563dfce2a5d490c45e6d77bf122d8d565db010e05d375a5bebea46553ee74bd8"),
                 parse("0x28da1f990bcad848c583da829fe711c332dd43e61bd0d53ab3482637b45d3ae8"),
             ],
-            parse("0x3460727108ab0bbd76c31512c4317f4316dbf9e6df37772e912876a0c5973d9f"),
+            parse("0xdc6c9e2449eda4f89efaa36f0c3303efe40e1f758e3e07917671806adc54607f"),
         );
     }
 
@@ -498,7 +498,7 @@ mod tests {
                 parse("0x61d60c7699b70ef978a9234014f39b65762e7200a738f56b51b0a2298d72ce8a"),
                 parse("0x4e4030d8711c3e5cfe5f06585aca8de02b09c29f8954c2377f963276f1687c57"),
             ],
-            parse("0x44b4ba3c824b9b6135db4dcf111190f7798d6ff860904028aca59f138fef60ca"),
+            parse("0xdbb06e23f1fc9d508a329164f301568d286a6acd35d8054b326ceeef9ad0e363"),
         );
     }
 
@@ -512,7 +512,7 @@ mod tests {
                 parse("0x11efa96295661bad96d7b61520d43a8157dfc14916d8cb1545e73cc543885685"),
                 parse("0x49e6a9d265a33ef1d2f77e8713a54706f4d59f825c33c34ac2df4d82339462bc"),
             ],
-            parse("0xa862d0f7ad8e40fb645ce0433a62582634f8847ca5010f4bead1ba0e97bdaca4"),
+            parse("0xb16376660f15c96680b0b15ccd2243086ae1232721a21329e9d4c09ac9ff5b04"),
         );
     }
 
@@ -532,7 +532,7 @@ mod tests {
                 gl(0xf200f2eaee2cb60b),
                 gl(0xc02e3026731d3837),
             ],
-            parse("0x166af0b0103850ec058eafc3e946473097c4e274ba74ad4a8a00433c7ad7f9e4"),
+            parse("0xdd9fda56b12d38b8da46594e28b598cf206559bb14572cca87f0c2524a9e738d"),
         );
     }
 
@@ -560,7 +560,7 @@ mod tests {
                 kb(0x7051ce17),
                 kb(0x2b5a384d),
             ],
-            parse("0xe9d1a20d3c6fafdbfa8d58d5c211931091f298098287bcd7c38f3619508104a3"),
+            parse("0x9fa5c9ddc33e8ce8098409854f8e20b1b31466918baae70008a58745700f5a58"),
         );
     }
 
@@ -574,7 +574,7 @@ mod tests {
                 parse("0x12f29346e161ced9e035d89992527158f50addde6bfb49b9f9cb8910ca5af618"),
                 parse("0x0d56c56ab54e77773ef8f7f19a99057d5782435bb32a34ca4934598569025701"),
             ],
-            parse("0x9f2d2bd953763f78df14e0e119f960dfedc2bc0fd4a83c05166e11381eafca42"),
+            parse("0xf221bb71ca447c9cfd2883f22abf9ab6f2307633553ca6156021b7e344c6651f"),
         );
     }
 
@@ -589,7 +589,7 @@ mod tests {
                 parse("0x175f55b671cc19b43c465849f7a4afc0d06daf28383d7ca9495ab09ab09f3097"),
                 parse("0x6fb73953a1eed14e87064341135048a1f5d78c4b89d971adedf1b8c23e9ed615"),
             ],
-            parse("0xe2b887eb064998ebec1b6a1c010979182534642478f018eb63d595d8caaec4bf"),
+            parse("0xe568b2e96d8505c78891eddf602a1a54caec8de5689387049493d88ea64a87f2"),
         );
     }
 
@@ -604,7 +604,7 @@ mod tests {
                 parse("0x0e4c1a30cf610d310b4e5a76fb36106ce5e32db55004afdc79866acec608555a"),
                 parse("0x70e8bd2734854bbd91473c7c6901482b9bb70855d1a6527b041d510aefc70783"),
             ],
-            parse("0xd41585866a26c1cc4d9cd9eee978e9c2538cd727c98103bfea73b28c562ade9c"),
+            parse("0x4ede5ad83be37e04fb55f5a0ce8c626a4833fba3657ebb5db7f58fd1c87484fc"),
         );
     }
 
@@ -624,7 +624,7 @@ mod tests {
                 gl(0xf475eceec2c0cd6d),
                 gl(0xd8aaf6a618e3f326),
             ],
-            parse("0x3dcd5da359ac2ee5dd3788f5c24a7ef96e03011d73b5e89672964a86da8a24b6"),
+            parse("0x7c0b70dbe6342a7f8a362e76cf068f9b60ec31859a547eb37e5673b20cb7fe00"),
         );
         test_sponge_impl::<GL, GL4, Poseidon2GoldilocksT12, 12, 8, 4, 13>(
             177,
@@ -639,7 +639,7 @@ mod tests {
                 gl(0x04b0432cf916bb60),
                 gl(0xcd9748d4dc482e4d),
             ],
-            parse("0x77af805400a26e4445ffc0da0be16c6f790faf7da65c574e193a88b28c677479"),
+            parse("0x31614d548b9f8d3764114fbaeb3c6fe7bfc5e7ef95f2f6bd8615e407f67b2779"),
         );
     }
 
