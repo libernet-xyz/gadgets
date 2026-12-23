@@ -191,6 +191,7 @@ mod tests {
     use super::*;
     use crate::poseidon1;
     use crate::poseidon2;
+    use crate::utils::block_on;
     use primitive_types::H256;
     use starkom_ff::Field;
     use starkom_pcs::hash::Sha2Hash;
@@ -389,9 +390,9 @@ mod tests {
         assert_eq!(circuit.num_columns(), expected_width);
         assert_eq!(witness_outputs, output_cells.map(CellOrUnconstrained::Cell));
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit
-            .prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options())
-            .unwrap();
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options()))
+                .unwrap();
         assert!(proof.pcs_config().satisfies(circuit.pcs_config()));
         let circuit = circuit.to_compressed::<Sha2Hash<G>>();
         assert_eq!(circuit.commitment(), circuit_commitment);

@@ -800,6 +800,7 @@ impl<F: Field256> PlonkChip<F, 1, 162> for FullTritDecomposerChip256<F> {
 ))]
 mod tests {
     use super::*;
+    use crate::utils::block_on;
     use primitive_types::H256;
     use starkom_bluesky::{Scalar as BS, parse_scalar};
     use starkom_goldilocks::{GL, GL4};
@@ -1056,9 +1057,9 @@ mod tests {
             });
         assert_eq!(bits, decompose_bits::<F, N>(value.into())[0..N]);
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit
-            .prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options())
-            .unwrap();
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options()))
+                .unwrap();
         let circuit = circuit.to_compressed::<Sha2Hash<G>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
         let openings = circuit.verify(&proof).unwrap();
@@ -1164,9 +1165,9 @@ mod tests {
                 .is_ok()
         );
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit
-            .prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options())
-            .unwrap();
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options()))
+                .unwrap();
         let circuit = circuit.to_compressed::<Sha2Hash<G>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
         let openings = circuit.verify(&proof).unwrap();
@@ -1278,9 +1279,9 @@ mod tests {
             });
         assert_eq!(bits, decompose_bits::<F, N>(value.into()));
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit
-            .prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options())
-            .unwrap();
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options()))
+                .unwrap();
         let circuit = circuit.to_compressed::<Sha2Hash<G>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
         let openings = circuit.verify(&proof).unwrap();
@@ -1539,9 +1540,9 @@ mod tests {
             });
         assert_eq!(trits, decompose_trits::<F, N>(value.into())[0..N]);
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit
-            .prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options())
-            .unwrap();
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options()))
+                .unwrap();
         let circuit = circuit.to_compressed::<Sha2Hash<G>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
         let openings = circuit.verify(&proof).unwrap();
@@ -1697,9 +1698,9 @@ mod tests {
                 .is_ok()
         );
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit
-            .prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options())
-            .unwrap();
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options()))
+                .unwrap();
         let circuit = circuit.to_compressed::<Sha2Hash<G>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
         let openings = circuit.verify(&proof).unwrap();
@@ -1799,9 +1800,9 @@ mod tests {
             });
         assert_eq!(trits, decompose_trits::<F, N>(value.into()));
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit
-            .prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options())
-            .unwrap();
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options()))
+                .unwrap();
         let circuit = circuit.to_compressed::<Sha2Hash<G>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
         let openings = circuit.verify(&proof).unwrap();

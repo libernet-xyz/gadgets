@@ -296,6 +296,7 @@ impl<F: PrimeField32, const H: usize, C: PoseidonConfig<F, 32>> PlonkChip<F, 16,
 #[cfg(all(test, feature = "koalabear"))]
 mod tests {
     use super::*;
+    use crate::utils::block_on;
     use crate::utils::hash_to_scalar;
     use primitive_types::{H256, U256};
     use starkom_ff::Field;
@@ -391,7 +392,8 @@ mod tests {
             _ => panic!(),
         });
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit.prove::<Sha2Hash<KB8>>(witness, &circuit.default_proof_options())?;
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<KB8>>(witness, &circuit.default_proof_options()))?;
         let circuit = circuit.to_compressed::<Sha2Hash<KB8>>();
         // assert_eq!(circuit.commitment(), circuit_commitment);  // TODO: re-enable
         let openings = circuit.verify(&proof)?;
@@ -761,7 +763,8 @@ mod tests {
 
         circuit.check_witness(&witness).unwrap();
 
-        let proof = circuit.prove::<Sha2Hash<KB8>>(witness, &circuit.default_proof_options())?;
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<KB8>>(witness, &circuit.default_proof_options()))?;
         let openings = circuit.verify(&proof)?;
         for i in 0..8 {
             assert_eq!(openings[&root_hash[i]], expected_root_hash[i]);
