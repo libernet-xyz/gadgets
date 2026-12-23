@@ -772,6 +772,7 @@ impl<F: PrimeField256, C: PoseidonConfig<F, 5>> PlonkChip<F, 2, 1> for FullTerna
 #[cfg(all(test, feature = "bluesky"))]
 mod tests {
     use super::*;
+    use crate::utils::block_on;
     use crate::utils::hash_to_scalar;
     use primitive_types::{H256, U256};
     use starkom_bluesky::{Scalar, from_const, parse_scalar};
@@ -834,7 +835,8 @@ mod tests {
             _ => panic!(),
         };
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit.prove::<Sha2Hash<Scalar>>(witness, &circuit.default_proof_options())?;
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<Scalar>>(witness, &circuit.default_proof_options()))?;
         let circuit = circuit.to_compressed::<Sha2Hash<Scalar>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
         let openings = circuit.verify(&proof)?;
@@ -847,7 +849,7 @@ mod tests {
         let path = [[from_const(12), from_const(34)]];
         let root_hash =
             parse_scalar("0x5c7e89842c3aaeea2f048e1d6de663af6ad11dce7d98d17b19cec47bf53c37b0");
-        let c = parse_hash("0xdb408e3fe8d36845d135a538382b6ee1088997f922f107df44be3eda0e0a8514");
+        let c = parse_hash("0xd8ea97492ba994c3c373d3462805a820301724c632ef1cecd786c955beb8fe30");
         assert!(test_binary_smt::<1>(0, 12, path, root_hash, c).is_ok());
         assert!(test_binary_smt::<1>(1, 34, path, root_hash, c).is_ok());
     }
@@ -857,7 +859,7 @@ mod tests {
         let path = [[from_const(34), from_const(12)]];
         let root_hash =
             parse_scalar("0x24f2dd48eeacd81ea136caab8718c4a9aa9447bef333bdb57b22cd3260923157");
-        let c = parse_hash("0xdb408e3fe8d36845d135a538382b6ee1088997f922f107df44be3eda0e0a8514");
+        let c = parse_hash("0xd8ea97492ba994c3c373d3462805a820301724c632ef1cecd786c955beb8fe30");
         assert!(test_binary_smt::<1>(0, 34, path, root_hash, c).is_ok());
         assert!(test_binary_smt::<1>(1, 12, path, root_hash, c).is_ok());
     }
@@ -867,7 +869,7 @@ mod tests {
         let path = [[from_const(56), from_const(78)]];
         let root_hash =
             parse_scalar("0x76eb513de049a9f257d5e041ba17f3c7ce2e4a9341d39336df809ca1f1e23e1f");
-        let c = parse_hash("0xdb408e3fe8d36845d135a538382b6ee1088997f922f107df44be3eda0e0a8514");
+        let c = parse_hash("0xd8ea97492ba994c3c373d3462805a820301724c632ef1cecd786c955beb8fe30");
         assert!(test_binary_smt::<1>(0, 56, path, root_hash, c).is_ok());
         assert!(test_binary_smt::<1>(1, 78, path, root_hash, c).is_ok());
     }
@@ -883,7 +885,7 @@ mod tests {
         ];
         let root_hash =
             parse_scalar("0x6f84a941a15c857ea77930bf2d3dddf58fbe61d29eb9d3da229d2158bdbd7445");
-        let c = parse_hash("0xb62118b5894f7f92ac63df686c85e4f168012f6a37f11ac025a4e29c36d3c0ab");
+        let c = parse_hash("0x51fb429b9e3ebe0171dd1acca17eb40ca2a9bc64a8e36dfaf1c7fb87f40cbb88");
         assert!(test_binary_smt::<2>(0, 12, path, root_hash, c).is_ok());
         assert!(test_binary_smt::<2>(1, 34, path, root_hash, c).is_ok());
     }
@@ -899,7 +901,7 @@ mod tests {
         ];
         let root_hash =
             parse_scalar("0x6f84a941a15c857ea77930bf2d3dddf58fbe61d29eb9d3da229d2158bdbd7445");
-        let c = parse_hash("0xb62118b5894f7f92ac63df686c85e4f168012f6a37f11ac025a4e29c36d3c0ab");
+        let c = parse_hash("0x51fb429b9e3ebe0171dd1acca17eb40ca2a9bc64a8e36dfaf1c7fb87f40cbb88");
         assert!(test_binary_smt::<2>(2, 56, path, root_hash, c).is_ok());
         assert!(test_binary_smt::<2>(3, 78, path, root_hash, c).is_ok());
     }
@@ -939,7 +941,8 @@ mod tests {
             _ => panic!(),
         };
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit.prove::<Sha2Hash<Scalar>>(witness, &circuit.default_proof_options())?;
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<Scalar>>(witness, &circuit.default_proof_options()))?;
         let circuit = circuit.to_compressed::<Sha2Hash<Scalar>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
         let openings = circuit.verify(&proof)?;
@@ -952,7 +955,7 @@ mod tests {
         let path = [[from_const(12), from_const(34), from_const(56)]];
         let root_hash =
             parse_scalar("0x475927bdf7f82c894db3074d32f1602b36df740779717e47b4cb035660f234ff");
-        let c = parse_hash("0xcc9ac52289150f51802b986558c3a91f5deecfd4b9fa87758796108ffa286198");
+        let c = parse_hash("0xcd02dc6cbb6786735c69e39a15399fbfa1a1dbe9f5fdf7c2d3b74cabc155c2ca");
         assert!(test_ternary_smt::<1>(0, 12, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<1>(1, 34, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<1>(2, 56, path, root_hash, c).is_ok());
@@ -963,7 +966,7 @@ mod tests {
         let path = [[from_const(34), from_const(56), from_const(12)]];
         let root_hash =
             parse_scalar("0x18ae6c0c541342ec2a98f155ad29bd056f7e10ca4aa384ff0fadd598d0e1a2a4");
-        let c = parse_hash("0xcc9ac52289150f51802b986558c3a91f5deecfd4b9fa87758796108ffa286198");
+        let c = parse_hash("0xcd02dc6cbb6786735c69e39a15399fbfa1a1dbe9f5fdf7c2d3b74cabc155c2ca");
         assert!(test_ternary_smt::<1>(0, 34, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<1>(1, 56, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<1>(2, 12, path, root_hash, c).is_ok());
@@ -974,7 +977,7 @@ mod tests {
         let path = [[from_const(56), from_const(78), from_const(90)]];
         let root_hash =
             parse_scalar("0x72297995c4fb54677035c53979a65dc027d50573af8489f3e9b1ac4b070a382a");
-        let c = parse_hash("0xcc9ac52289150f51802b986558c3a91f5deecfd4b9fa87758796108ffa286198");
+        let c = parse_hash("0xcd02dc6cbb6786735c69e39a15399fbfa1a1dbe9f5fdf7c2d3b74cabc155c2ca");
         assert!(test_ternary_smt::<1>(0, 56, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<1>(1, 78, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<1>(2, 90, path, root_hash, c).is_ok());
@@ -992,7 +995,7 @@ mod tests {
         ];
         let root_hash =
             parse_scalar("0x2d1ebbf130db703af5cc8013102a7da3df135585a8cc686d1134a1663909fdaf");
-        let c = parse_hash("0xed1e1cb27b3031de84f40f1f6ac599ea293870cbb875bd5cc4b45afcfe2bddbd");
+        let c = parse_hash("0x988d4ca55210012138b264b8036bb92534671d4f92ea30fd2ea588bc5bc9de60");
         assert!(test_ternary_smt::<2>(0, 12, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<2>(1, 34, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<2>(2, 56, path, root_hash, c).is_ok());
@@ -1010,7 +1013,7 @@ mod tests {
         ];
         let root_hash =
             parse_scalar("0x2d1ebbf130db703af5cc8013102a7da3df135585a8cc686d1134a1663909fdaf");
-        let c = parse_hash("0xed1e1cb27b3031de84f40f1f6ac599ea293870cbb875bd5cc4b45afcfe2bddbd");
+        let c = parse_hash("0x988d4ca55210012138b264b8036bb92534671d4f92ea30fd2ea588bc5bc9de60");
         assert!(test_ternary_smt::<2>(3, 34, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<2>(4, 56, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<2>(5, 12, path, root_hash, c).is_ok());
@@ -1028,7 +1031,7 @@ mod tests {
         ];
         let root_hash =
             parse_scalar("0x2d1ebbf130db703af5cc8013102a7da3df135585a8cc686d1134a1663909fdaf");
-        let c = parse_hash("0xed1e1cb27b3031de84f40f1f6ac599ea293870cbb875bd5cc4b45afcfe2bddbd");
+        let c = parse_hash("0x988d4ca55210012138b264b8036bb92534671d4f92ea30fd2ea588bc5bc9de60");
         assert!(test_ternary_smt::<2>(6, 56, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<2>(7, 78, path, root_hash, c).is_ok());
         assert!(test_ternary_smt::<2>(8, 90, path, root_hash, c).is_ok());
@@ -1353,7 +1356,8 @@ mod tests {
 
         circuit.check_witness(&witness).unwrap();
 
-        let proof = circuit.prove::<Sha2Hash<Scalar>>(witness, &circuit.default_proof_options())?;
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<Scalar>>(witness, &circuit.default_proof_options()))?;
         let openings = circuit.verify(&proof)?;
         assert_eq!(openings[&root_hash], expected_root_hash);
 
@@ -1506,7 +1510,8 @@ mod tests {
 
         circuit.check_witness(&witness).unwrap();
 
-        let proof = circuit.prove::<Sha2Hash<Scalar>>(witness, &circuit.default_proof_options())?;
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<Scalar>>(witness, &circuit.default_proof_options()))?;
         let openings = circuit.verify(&proof)?;
         assert_eq!(openings[&root_hash], expected_root_hash);
 
@@ -1648,7 +1653,7 @@ mod tests {
             })
             .unwrap();
         assert_eq!(circuit.num_rows(), chip.height() + 1);
-        assert_eq!(circuit.pcs_config().degree_bound, 128);
+        assert_eq!(circuit.pcs_config().degree_bound, 256);
         assert_eq!(circuit.num_columns(), chip.width());
 
         let mut witness = circuit.make_witness();
@@ -1665,15 +1670,14 @@ mod tests {
 
         circuit.check_witness(&witness).unwrap();
 
-        let proof = circuit
-            .prove::<Keccak256Hash<Scalar>>(
-                witness,
-                &ProofOptions {
-                    max_fri_rounds: 0,
-                    ..circuit.default_proof_options()
-                },
-            )
-            .unwrap();
+        let proof = block_on(circuit.prove::<Keccak256Hash<Scalar>>(
+            witness,
+            &ProofOptions {
+                max_fri_rounds: 0,
+                ..circuit.default_proof_options()
+            },
+        ))
+        .unwrap();
         let openings = circuit.verify(&proof).unwrap();
         assert_eq!(openings[&root_hash], expected_root_hash);
     }
@@ -1733,13 +1737,13 @@ mod tests {
 
         circuit.check_witness(&witness).unwrap();
 
-        let proof = circuit.prove::<Sha2Hash<Scalar>>(
+        let proof = block_on(circuit.prove::<Sha2Hash<Scalar>>(
             witness,
             &ProofOptions {
                 max_fri_rounds: 0,
                 ..circuit.default_proof_options()
             },
-        )?;
+        ))?;
         let openings = circuit.verify(&proof)?;
         assert_eq!(openings[&root_hash], expected_root_hash);
 
@@ -1839,13 +1843,13 @@ mod tests {
 
         circuit.check_witness(&witness).unwrap();
 
-        let proof = circuit.prove::<Sha2Hash<Scalar>>(
+        let proof = block_on(circuit.prove::<Sha2Hash<Scalar>>(
             witness,
             &ProofOptions {
                 max_fri_rounds: 0,
                 ..circuit.default_proof_options()
             },
-        )?;
+        ))?;
         let openings = circuit.verify(&proof)?;
         assert_eq!(openings[&root_hash], expected_root_hash);
 
@@ -1948,15 +1952,14 @@ mod tests {
 
         circuit.check_witness(&witness).unwrap();
 
-        let proof = circuit
-            .prove::<Keccak256Hash<Scalar>>(
-                witness,
-                &ProofOptions {
-                    max_fri_rounds: 0,
-                    ..circuit.default_proof_options()
-                },
-            )
-            .unwrap();
+        let proof = block_on(circuit.prove::<Keccak256Hash<Scalar>>(
+            witness,
+            &ProofOptions {
+                max_fri_rounds: 0,
+                ..circuit.default_proof_options()
+            },
+        ))
+        .unwrap();
         let openings = circuit.verify(&proof).unwrap();
         assert_eq!(openings[&root_hash], expected_root_hash);
     }

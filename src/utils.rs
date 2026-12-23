@@ -12,6 +12,32 @@ pub(crate) fn hash_to_scalar<F: Field256>(message: &[u8]) -> F {
     F::from_h512(H512::from_slice(hasher.finalize().as_slice()))
 }
 
+/// Blocks the current thread until `future` completes, returning its output.
+#[cfg(test)]
+pub(crate) fn block_on<T>(future: impl Future<Output = T>) -> T {
+    use std::pin::pin;
+    use std::sync::Arc;
+    use std::task::{Context, Poll};
+
+    struct ThreadWaker(std::thread::Thread);
+
+    impl std::task::Wake for ThreadWaker {
+        fn wake(self: std::sync::Arc<Self>) {
+            self.0.unpark();
+        }
+    }
+
+    let mut future = pin!(future);
+    let waker = Arc::new(ThreadWaker(std::thread::current())).into();
+    let mut context = Context::from_waker(&waker);
+    loop {
+        if let Poll::Ready(output) = future.as_mut().poll(&mut context) {
+            return output;
+        }
+        std::thread::park();
+    }
+}
+
 #[cfg(all(test, feature = "bluesky"))]
 mod tests {
     use super::*;

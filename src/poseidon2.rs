@@ -215,6 +215,7 @@ impl<F: PrimeField, C: poseidon2::Config<F, T>, const T: usize> PlonkChip<F, T, 
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::utils::block_on;
     use primitive_types::H256;
     use starkom_ff::{PrimeField64, PrimeField256};
     use starkom_pcs::hash::Sha2Hash;
@@ -271,7 +272,8 @@ mod tests {
         assert_eq!(witness.num_columns(), chip.width());
         let output = witness.sub_chip(0, 0, &chip, inputs.map(|input| input.into()))?;
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit.prove::<Sha2Hash<F>>(witness, &circuit.default_proof_options())?;
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<F>>(witness, &circuit.default_proof_options()))?;
         assert!(proof.pcs_config().satisfies(circuit.pcs_config()));
         let circuit = circuit.to_compressed::<Sha2Hash<F>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
@@ -480,7 +482,8 @@ mod tests {
         assert_eq!(witness.num_columns(), chip.width());
         let output = witness.sub_chip(0, 0, &chip, inputs.map(|input| input.into()))?;
         circuit.check_witness(&witness).unwrap();
-        let proof = circuit.prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options())?;
+        let proof =
+            block_on(circuit.prove::<Sha2Hash<G>>(witness, &circuit.default_proof_options()))?;
         assert!(proof.pcs_config().satisfies(circuit.pcs_config()));
         let circuit = circuit.to_compressed::<Sha2Hash<G>>();
         assert_eq!(circuit.commitment(), circuit_commitment);
