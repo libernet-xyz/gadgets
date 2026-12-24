@@ -1,6 +1,6 @@
 [package]
 name = "starkom-gadgets"
-version = "6.0.0"
+version = "6.0.1"
 description = "Reusable Starkom chips."
 license = "Apache-2.0"
 repository = "https://github.com/libernet-xyz/gadgets.git"
@@ -22,8 +22,8 @@ starkom-bn254 = { version = "1.0.1", optional = true }
 starkom-ff = "5.0.4"
 starkom-goldilocks = { version = "4.0.1", optional = true }
 starkom-koalabear = { version = "2.0.1", optional = true }
-starkom-pcs = "13.0.0"
-starkom-plonk = "14.0.0"
+starkom-pcs = "13.1.0"
+starkom-plonk = "14.0.1"
 starkom-poseidon = "5.2.1"
 starkom-poseidon2 = "7.1.4"
 starkom-schraderbrau = { version = "2.0.1", optional = true }
